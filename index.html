@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <meta name="google-site-verification" content="GMG3hllU4rH7yEvFwdbBQFT1afCKv29FbxDrap7ikp4" />
+   <meta name="google-site-verification" content="EICzyt2onUzwylkubebi5Bhk2EcIKMrLhHLj6yOEvZw" />
     <meta name="description" content="الموقع الشخصي لمحمد عبدالرحيم إبراهيم العباس — أخصائي تقنية معلومات، شبكات، دعم فني ومطور أنظمة في السودان.">
     <meta name="keywords" content="محمد عبدالرحيم, أخصائي تقنية معلومات, شبكات, دعم فني, مطور أنظمة, Odoo, PHP, MySQL, السودان">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -800,25 +800,69 @@
                 display: block;
             }
 
+            .hero-section {
+                padding: 28px 0 32px;
+            }
             .hero-content {
                 flex-direction: column;
                 text-align: center;
+                gap: 32px;
+            }
+            .hero-text,
+            .hero-image {
+                flex: 1 1 auto;
+                width: 100%;
             }
             .hero-desc {
                 max-width: 100%;
+                margin-bottom: 26px;
             }
             .hero-buttons {
                 justify-content: center;
             }
-            .hero-image img {
-                max-width: 360px;
+            .hero-image {
+                justify-content: center;
+                align-items: center;
             }
-            .about-content {
+            .hero-image img {
+                width: 100%;
+                max-width: 340px;
+                height: auto;
+                display: block;
+                margin: 0 auto;
+            }
+
+            .about-section .about-content {
                 flex-direction: column;
                 text-align: center;
+                gap: 30px;
+            }
+            .about-image,
+            .about-text {
+                flex: 1 1 auto;
+                width: 100%;
+            }
+            .about-image {
+                display: flex;
+                justify-content: center;
+            }
+            .about-image img {
+                width: 100%;
+                max-width: 340px;
+                height: auto;
+                display: block;
+                margin: 0 auto;
+            }
+            .about-text h3 {
+                font-size: 1.75rem;
             }
             .about-info {
                 text-align: right;
+            }
+            .cv-blocks {
+                grid-template-columns: 1fr;
+                gap: 22px;
+                margin-top: 34px;
             }
             .contact-container {
                 grid-template-columns: 1fr;
@@ -829,13 +873,85 @@
         }
 
         @media (max-width: 576px) {
+            .container {
+                padding: 0 16px;
+            }
+            .page {
+                padding-top: 84px;
+            }
+            .hero-section {
+                padding: 16px 0 28px;
+            }
+            .hero-badge {
+                font-size: 0.78rem;
+                padding: 5px 14px;
+                margin-bottom: 14px;
+            }
             .hero-title {
-                font-size: 2.4rem;
+                font-size: 2.1rem;
+                line-height: 1.25;
+            }
+            .hero-sub {
+                font-size: 1.12rem;
+                margin-bottom: 14px;
+            }
+            .hero-desc {
+                font-size: 0.98rem;
+                line-height: 1.8;
+            }
+            .hero-image img {
+                max-width: 280px;
+                border-radius: 18px;
             }
             .hero-stats {
-                flex-direction: column;
-                gap: 20px;
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 18px;
+                margin-top: 36px;
+                padding-top: 28px;
             }
+            .stat-number {
+                font-size: 2rem;
+            }
+            .stat-label {
+                font-size: 0.92rem;
+            }
+
+            .about-image img {
+                max-width: 270px;
+            }
+            .about-text h3 {
+                font-size: 1.45rem;
+                line-height: 1.4;
+            }
+            .about-text p {
+                font-size: 0.96rem;
+                text-align: right;
+            }
+            .about-info {
+                padding: 18px 16px;
+            }
+            .info-item {
+                flex-direction: column;
+                gap: 2px;
+                padding: 8px 0;
+            }
+            .info-label {
+                min-width: auto;
+                font-size: 0.9rem;
+            }
+            .info-value {
+                font-size: 0.95rem;
+                overflow-wrap: anywhere;
+            }
+            .cv-block-card {
+                padding: 20px 16px;
+                text-align: right;
+            }
+            .cv-block-card h3 {
+                font-size: 1.25rem;
+            }
+
             .projects-grid {
                 grid-template-columns: 1fr;
             }
@@ -844,7 +960,7 @@
             }
             .btn {
                 padding: 12px 24px;
-                font-size: 1rem;
+                font-size: 0.98rem;
             }
             .contact-info-item {
                 flex-direction: column;
@@ -948,7 +1064,7 @@
                         </h1>
                         <h2 class="hero-sub">Network &amp; Troubleshooting Specialist &bull; Systems Developer</h2>
                         <p class="hero-desc">
-                            خريج بكالوريوس تقنية المعلومات (مرتبة الشرف) من جامعة شندي، بخبرة عملية في مجال الشبكات وحل الأعطال الفنية بشركة القمة للصناعات الغذائية، بالإضافة إلى تطوير أنظمة ERP، نقاط البيع (POS)، وتطبيقات الويب باستخدام PHP وMySQL وFirebase وOdoo.
+                            خريج بكالوريوس تقنية المعلومات (مرتبة الشرف) من جامعة شندي، بخبرة عملية في مجال الشبكات وحل الأعطال الفنية ، بالإضافة إلى تطوير أنظمة ERP، نقاط البيع (POS)، وتطبيقات الويب باستخدام PHP وMySQL وFirebase وOdoo.
                         </p>
                         <div class="hero-buttons">
                             <a href="#projects" class="btn btn-primary" data-page="projects"><i class="fas fa-eye"></i> عرض أعمالي</a>
@@ -1023,23 +1139,23 @@
                         <h3><i class="fas fa-certificate"></i> الشهادات والتدريب</h3>
                         <div class="exp-item">
                             <div class="exp-role">CompTIA Network+ (N+)</div>
-                            <div class="exp-meta">منصة معارف (M3aarf) &bull; رقم الشهادة: 862bb7ad &bull; أبريل 2026</div>
+                            <div class="exp-meta">منصة معارف (M3aarf) &bull; رقم الشهادة: 862bb7ad &bull;</div>
                         </div>
                         <div class="exp-item">
                             <div class="exp-role">Networking Fundamentals (N+)</div>
-                            <div class="exp-meta">منصة IT Sharks &bull; رقم الشهادة: C-404785 &bull; أبريل 2026</div>
+                            <div class="exp-meta">منصة IT Sharks &bull; رقم الشهادة: C-404785 &bull;</div>
                         </div>
                         <div class="exp-item">
                             <div class="exp-role">Computer Fundamentals (A+)</div>
-                            <div class="exp-meta">منصة IT Sharks &bull; رقم الشهادة: C-404561 &bull; أبريل 2026</div>
+                            <div class="exp-meta">منصة IT Sharks &bull; رقم الشهادة: C-404561 &bull; </div>
                         </div>
                         <div class="exp-item">
                             <div class="exp-role">Develop Applications Using Odoo</div>
-                            <div class="exp-meta">منصة معارف (M3aarf) &bull; رقم الشهادة: 7d63639a &bull; أبريل 2026</div>
+                            <div class="exp-meta">منصة معارف (M3aarf) &bull; رقم الشهادة: 7d63639a &bull; </div>
                         </div>
                         <div class="exp-item">
                             <div class="exp-role">دورة تدريبية في إدخال البيانات</div>
-                            <div class="exp-meta">شركة الصفوة متعددة الأعمال &bull; 3 أشهر</div>
+                            <div class="exp-meta">شركة الصفوة متعددة الأعمال &bull;  </div>
                         </div>
                     </div>
                 </div>
